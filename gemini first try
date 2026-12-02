@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>时速40公里的承诺：快车时代，大凉山为什么还需要慢火车</title>
+<style>
+:root{--bg:#FAF6F4;--paper:#FFF;--tint:#F8ECEB;--ink:#1E1B1A;--ink-soft:#3D3836;--quiet:#746B68;--rule:#E4DADA;--red:#CF0017;--red-soft:rgba(207,0,23,.08);--gold:#E58C00;--dark-bg:#171514;--dark-ink:#F2ECE9;--dark-quiet:#A69D99;--serif:"Songti SC","STSong","Noto Serif SC","SimSun",serif;--sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.9 var(--sans);overflow-x:clip}
+img{max-width:100%;display:block}a{color:var(--red);text-underline-offset:3px}h1,h2,h3,h4,.serif{font-family:var(--serif)}.num-tab{font-variant-numeric:tabular-nums}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(20px,4vw)}.wide{max-width:1120px;margin:0 auto;padding:0 max(18px,4vw)}.band{padding-block:clamp(48px,7.5vw,92px)}
+p{margin:0 0 1.25em;color:var(--ink-soft)}p:last-child{margin-bottom:0}
+.quote-hl{color:var(--ink);font-weight:600;background:linear-gradient(transparent 64%,rgba(229,140,0,.28) 0);padding:0 2px}
+.pending-badge{display:inline-block;font-size:11px;line-height:1.2;padding:2px 6px;border:1px solid var(--gold);color:#9A5B00;background:rgba(229,140,0,.08);border-radius:3px;margin-left:4px;vertical-align:2px}
+.src-note{font-size:13px;line-height:1.65;color:var(--quiet);margin-top:10px}.src-note a{color:var(--quiet)}
+.telemetry{position:fixed;top:0;left:0;right:0;z-index:100;height:46px;background:rgba(250,246,244,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--rule);transform:translateY(-100%);transition:transform .3s ease}.telemetry.visible{transform:translateY(0)}
+.tel-inner{max-width:1120px;height:100%;margin:0 auto;padding:0 max(16px,3vw);display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px;font-size:13px}
+.tel-left,.tel-right{display:flex;align-items:center;gap:8px;white-space:nowrap}.tel-badge{background:var(--red);color:#fff;font-weight:700;font-size:11px;padding:2px 7px;border-radius:3px}
+.tel-st{font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}.tel-track{position:relative;height:14px;display:flex;align-items:center}
+.tel-rail{width:100%;height:3px;background:var(--rule);border-radius:2px;position:relative;overflow:hidden}.tel-north{position:absolute;left:0;top:0;bottom:0;width:41.7%;background:rgba(207,0,23,.24)}.tel-fill{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--red)}
+.tel-dot{position:absolute;left:0;top:50%;width:11px;height:11px;border-radius:50%;background:var(--red);border:2px solid #fff;box-shadow:0 0 0 2px rgba(207,0,23,.28);transform:translate(-50%,-50%)}
+.tel-zone{font-size:11px;padding:2px 8px;border-radius:12px;font-weight:600;background:var(--red-soft);color:var(--red)}.tel-zone.south{background:#ECE7E5;color:var(--quiet)}.tel-act{color:var(--quiet);font-size:12px}
+.hero{position:relative;min-height:min(100svh,900px);display:grid;align-items:end;color:#fff;isolation:isolate;background:var(--dark-bg)}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%;z-index:-2;filter:brightness(.86)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(16,13,12,.2) 0%,rgba(16,13,12,.18) 38%,rgba(16,13,12,.88) 88%,#100D0C 100%)}
+.hero-content{width:100%;padding:80px 0 clamp(44px,8vh,84px)}.hero-kicker{display:inline-flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.14em;color:rgba(255,255,255,.85);margin:0 0 16px}
+.hero-kicker::before{content:"";width:24px;height:2px;background:var(--red)}.hero h1{font-size:clamp(44px,8.5vw,104px);line-height:1.04;font-weight:900;margin:0;color:#fff}.hero h1 em{font-style:normal;color:#FF4D5E}
+.hero-sub{font-family:var(--serif);font-size:clamp(19px,2.5vw,28px);font-weight:600;color:rgba(255,255,255,.92);margin:16px 0 26px;line-height:1.45}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:13.5px;color:rgba(255,255,255,.72);border-top:1px solid rgba(255,255,255,.2);padding-top:16px}
+.hero-down{display:inline-flex;align-items:center;gap:10px;margin-top:26px;color:#fff;text-decoration:none;font-size:13px;opacity:.9}.hero-down span{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.55);font-size:16px}
+.rail-divider{max-width:1120px;margin:0 auto;padding:0 max(18px,4vw)}.rail-bar{height:20px;background:repeating-linear-gradient(90deg,var(--ink) 0 3px,transparent 3px 24px) 0 50%/100% 10px no-repeat,linear-gradient(var(--ink),var(--ink)) 0 4px/100% 1.5px no-repeat,linear-gradient(var(--ink),var(--ink)) 0 14.5px/100% 1.5px no-repeat;opacity:.35}
+.yi-trim{height:5px;background:repeating-linear-gradient(90deg,var(--ink) 0 18px,var(--red) 18px 30px,var(--gold) 30px 36px,var(--red) 36px 48px)}
+.act-head{display:grid;grid-template-columns:1fr 1fr;min-height:420px;background:var(--dark-bg);color:var(--dark-ink);overflow:hidden}.act-head.rev .act-media{order:2}
+.act-media{min-height:300px;overflow:hidden}.act-media img{width:100%;height:100%;object-fit:cover}
+.act-text{padding:clamp(30px,5vw,68px);display:flex;flex-direction:column;justify-content:flex-end;gap:14px}.act-time{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:#FF5D6C}
+.act-time::before{content:"";width:8px;height:8px;border-radius:50%;background:#FF5D6C}.act-head h2{font-size:clamp(30px,4vw,46px);line-height:1.14;margin:0;font-weight:900;color:#fff}
+.act-lead{font-size:16px;line-height:1.7;color:rgba(242,236,233,.78);margin:0}
+.lede-serif{font-family:var(--serif);font-size:clamp(20px,2.4vw,24px);font-weight:700;line-height:1.65;color:var(--ink)}
+.trans-q{font-family:var(--serif);font-size:clamp(19px,2.2vw,22px);font-weight:700;line-height:1.6;color:var(--ink);border-left:3px solid var(--red);padding-left:16px;margin-top:32px}
+.tear-wrap{margin:28px 0 12px;display:grid;grid-template-columns:1fr auto 1fr}.ticket-half{background:var(--paper);border:1px solid var(--rule);padding:20px 22px;display:flex;flex-direction:column;justify-content:space-between}
+.ticket-half.left{border-right:1px dashed #C7BABA;border-radius:8px 0 0 8px;background:#F4F1F0}.ticket-half.right{border-left:1px dashed #E8B4B8;border-radius:0 8px 8px 0;background:#FFF9F9;border-color:rgba(207,0,23,.35)}
+.tear-gap{width:14px;background:repeating-linear-gradient(180deg,transparent 0 6px,var(--rule) 6px 8px);opacity:.5}.tk-label{font-size:12px;font-weight:700;color:var(--quiet)}.ticket-half.right .tk-label{color:var(--red)}
+.tk-price{font-family:var(--serif);font-size:clamp(34px,5vw,50px);font-weight:900;line-height:1.1;margin:8px 0 6px}.ticket-half.left .tk-price{color:#59524F}.ticket-half.right .tk-price{color:var(--red)}.tk-price small{font-size:.42em;margin-left:3px}
+.tk-meta{font-size:14px;color:var(--quiet);line-height:1.55}
+.ticket-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:26px 0}
+.tk-card{position:relative;background:var(--paper);border:1px solid var(--rule);border-radius:7px;padding:18px 20px 16px;--notch-bg:var(--bg)}
+.tk-card::before,.tk-card::after{content:"";position:absolute;top:50%;width:14px;height:14px;border-radius:50%;background:var(--notch-bg);border:1px solid var(--rule);transform:translateY(-50%)}
+.tk-card::before{left:-8px;clip-path:inset(0 0 0 50%)}.tk-card::after{right:-8px;clip-path:inset(0 50% 0 0)}
+.tk-card b{display:block;font-family:var(--serif);font-size:clamp(26px,3.5vw,36px);font-weight:900;line-height:1.12;color:var(--red);white-space:nowrap}.tk-card b small{font-size:.44em;margin-left:2px}.tk-card span{display:block;margin-top:6px;font-size:13.5px;line-height:1.5;color:var(--quiet)}.tk-card.gold b{color:var(--gold)}
+.speed-split{display:grid;grid-template-columns:1fr 1fr;background:var(--dark-bg);color:var(--dark-ink)}.speed-side{padding:clamp(30px,5vw,64px) clamp(24px,4vw,52px);border-right:1px solid rgba(255,255,255,.08)}.speed-side:last-child{border-right:0}
+.speed-num{font-family:var(--serif);font-size:clamp(64px,11vw,132px);font-weight:900;line-height:.92}.speed-side.slow .speed-num{color:#FF4D5E}.speed-side.fast .speed-num{color:#86A4BA}.speed-desc{margin-top:14px;font-size:15px;line-height:1.65;color:rgba(242,236,233,.8)}
+figure.photo{margin:28px 0}figure.photo img{width:100%;max-height:72vh;object-fit:cover;border-radius:6px}figure.photo figcaption{font-size:13.5px;color:var(--quiet);margin-top:8px}
+.photo-duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:26px 0}.photo-duo img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+.chart-box{background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:clamp(20px,3vw,30px);margin:28px 0}
+.chart-kicker{font-size:12px;font-weight:700;color:var(--red);letter-spacing:.08em;margin:0 0 6px}.chart-title{font-family:var(--serif);font-size:clamp(19px,2.2vw,24px);font-weight:900;line-height:1.38;color:var(--ink);margin:0 0 8px}
+.chart-sub{font-size:14px;color:var(--quiet);margin:0 0 18px;line-height:1.6}.chart-svg-wrap{width:100%}.chart-svg-wrap svg{display:block;width:100%;height:auto}
+.scrolly{display:grid;grid-template-columns:1.35fr .85fr;gap:clamp(22px,3vw,40px);align-items:start;margin:28px 0}.scrolly-graphic{position:sticky;top:64px;background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:18px 18px 12px}
+.scrolly-steps{display:flex;flex-direction:column;gap:18px}.step-card{background:var(--paper);border:1px solid var(--rule);border-left:4px solid var(--rule);border-radius:8px;padding:20px;cursor:pointer;transition:border-color .2s,box-shadow .2s}
+.step-card.active{border-left-color:var(--red);box-shadow:0 8px 24px rgba(30,27,26,.06)}.step-time{font-size:13px;font-weight:700;color:var(--red);margin-bottom:6px}.step-card h3{font-size:19px;margin:0 0 8px;color:var(--ink)}.step-card p{font-size:15.5px;line-height:1.75;margin:0}
+.train-nav{background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:20px;margin:26px 0 38px}.car-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
+.car-btn{background:var(--bg);border:1.5px solid var(--rule);border-radius:8px;padding:14px;text-decoration:none;color:inherit;display:block;transition:all .2s}.car-btn:hover{border-color:var(--red);background:#FFF9F9}
+.car-no{display:inline-block;font-size:11px;font-weight:700;color:#fff;background:var(--ink);padding:2px 7px;border-radius:3px;margin-bottom:8px}.car-btn.red .car-no{background:var(--red)}.car-btn.gold .car-no{background:var(--gold)}
+.car-btn b{display:block;font-size:15px;color:var(--ink);margin-bottom:4px}.car-btn small{display:block;font-size:12.5px;color:var(--quiet);line-height:1.45}
+.slice-head{display:flex;align-items:baseline;gap:12px;margin:52px 0 16px;padding-bottom:10px;border-bottom:1px solid var(--rule)}.slice-tag{font-size:12px;font-weight:700;padding:3px 9px;border-radius:3px;background:var(--red);color:#fff;white-space:nowrap}.slice-tag.gold{background:var(--gold)}.slice-head h3{font-size:clamp(22px,2.8vw,28px);margin:0;color:var(--ink)}
+.ledger-shell{background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:clamp(20px,3vw,28px);margin:24px 0}.ledger-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}
+.ledger-tab{min-height:42px;padding:6px 14px;border:1px solid var(--rule);border-radius:24px;background:var(--bg);color:var(--ink);font:600 14px var(--sans);cursor:pointer}.ledger-tab[aria-selected="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.ledger-panel{background:var(--bg);border:1px solid var(--rule);border-left:4px solid var(--red);border-radius:8px;padding:18px 20px}.ledger-who{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:8px}.ledger-who b{font-family:var(--serif);font-size:21px;color:var(--ink)}.ledger-who span{font-size:13px;color:var(--quiet)}
+.ledger-big{font-family:var(--serif);font-size:clamp(24px,3.4vw,32px);font-weight:900;color:var(--red);margin:6px 0 10px}.mini-bars{display:grid;gap:10px;margin:12px 0}.mini-row{display:grid;grid-template-columns:7.5em 1fr 5.5em;gap:10px;align-items:center;font-size:14px}
+.mini-track{height:18px;background:#E8E0DD;border-radius:3px;position:relative;overflow:hidden}.mini-track i{position:absolute;inset:0 auto 0 0;border-radius:3px}.mini-track.red i{background:var(--red)}.mini-track.gray i{background:#7D7471}
+.book-controls{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.pill-btn{min-height:36px;padding:4px 12px;border-radius:20px;border:1px solid var(--rule);background:var(--bg);color:var(--ink-soft);font:13px var(--sans);cursor:pointer}.pill-btn.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.books-grid{display:grid;grid-template-columns:repeat(22,minmax(0,1fr));gap:5px;margin:12px 0}.books-grid i{aspect-ratio:3/4;border-radius:2px;background:var(--red);transition:opacity .2s}.books-grid i.other{background:var(--gold)}.books-grid i.dim{opacity:.15}
+.books-legend{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:13.5px;color:var(--quiet)}.books-legend b{display:inline-block;width:10px;height:13px;border-radius:2px;margin-right:6px;vertical-align:-2px}
+.ratio-bar{display:flex;height:34px;border-radius:6px;overflow:hidden;margin:14px 0;font-size:13.5px;font-weight:700;color:#fff}.ratio-seg{display:flex;align-items:center;justify-content:center}
+.notebook{background:#FFFDF7;border:1px solid #DFD5C0;border-radius:10px;padding:20px 22px;margin:24px 0;background-image:linear-gradient(transparent 95%,rgba(196,178,145,.25) 95%);background-size:100% 32px}
+.nb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}.nb-tab{min-height:38px;padding:6px 14px;border:1px solid #D8CBB2;background:#F7F1E3;color:#5C4B32;border-radius:6px;font:600 13.5px var(--sans);cursor:pointer}.nb-tab[aria-selected="true"]{background:#5C4B32;color:#FFFDF7;border-color:#5C4B32}
+.nb-body{font-size:15.5px;line-height:1.85;color:#3A3022}.nb-entry{font-family:var(--serif);font-size:17px;background:rgba(229,140,0,.1);border-left:3px solid var(--gold);padding:10px 14px;margin:10px 0}
+.sim-section{background:var(--paper);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding-block:clamp(44px,7vw,80px);transition:background-color .4s,color .4s}.sim-section.halted{background:#161A1E;color:#EAEFF3;border-color:#2A3138}
+.sim-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-bottom:22px}
+.sim-switch{display:inline-flex;align-items:center;gap:12px;min-height:46px;padding:8px 18px;border-radius:999px;border:2px solid var(--red);background:#fff;color:var(--red);font:700 15px var(--sans);cursor:pointer}
+.sim-switch .knob{width:38px;height:22px;border-radius:12px;background:#E8D5D7;position:relative}.sim-switch .knob::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:var(--red);transition:transform .25s}
+.sim-section.halted .sim-switch{background:var(--red);color:#fff}.sim-section.halted .sim-switch .knob{background:rgba(255,255,255,.3)}.sim-section.halted .sim-switch .knob::after{background:#fff;transform:translateX(16px)}
+.sim-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:20px 0 24px}.sim-card{background:var(--bg);border:1px solid var(--rule);border-radius:8px;padding:16px}.sim-section.halted .sim-card{background:#20262C;border-color:#343E47}
+.sim-card small{display:block;font-size:12px;font-weight:700;color:var(--quiet);margin-bottom:6px}.sim-section.halted .sim-card small{color:#95A3B0}.sim-card b{display:block;font-family:var(--serif);font-size:23px;color:var(--ink);margin-bottom:6px}.sim-section.halted .sim-card b{color:#FF5D6C}
+.sim-card p{font-size:14px;line-height:1.6;margin:0;color:var(--quiet)}.sim-section.halted .sim-card p{color:#C5D0DA}
+.st-pills{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0}.st-btn{min-height:38px;padding:4px 12px;border-radius:20px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);font:13.5px var(--sans);cursor:pointer}.st-btn.north{border-color:rgba(207,0,23,.35)}.st-btn[aria-pressed="true"]{background:var(--red);color:#fff;border-color:var(--red)}
+.sim-section.halted .st-btn{background:#20262C;border-color:#343E47;color:#C5D0DA}.sim-section.halted .st-btn.north{border-color:rgba(255,93,108,.45);color:#FFB3BA}.sim-section.halted .st-btn[aria-pressed="true"]{background:var(--red);color:#fff;border-color:var(--red)}
+.st-detail{background:var(--bg);border:1px solid var(--rule);border-left:4px solid var(--red);border-radius:8px;padding:18px}.sim-section.halted .st-detail{background:#20262C;border-color:#343E47;border-left-color:#FF5D6C}
+.st-detail h4{font-size:21px;margin:0 0 10px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}.st-detail dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px 18px;margin:0}.st-detail dt{font-size:12px;color:var(--quiet)}.sim-section.halted .st-detail dt{color:#8F9CA8}.st-detail dd{margin:2px 0 0;font-size:15px;font-weight:700}
+.outro-band{background:var(--tint)}.pull-quote{font-family:var(--serif);font-size:clamp(26px,4vw,42px);font-weight:900;line-height:1.42;color:var(--ink);margin:32px 0 10px}.pull-quote::before{content:"“";color:var(--red)}.pull-quote::after{content:"”";color:var(--red)}
+.verify-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:22px 0}.flip-card{background:transparent;perspective:1000px;min-height:210px;cursor:pointer;border:0;padding:0;text-align:left;font-family:var(--sans)}
+.flip-inner{position:relative;width:100%;height:100%;min-height:210px;transition:transform .5s;transform-style:preserve-3d}.flip-card.flipped .flip-inner{transform:rotateY(180deg)}
+.flip-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:9px;padding:18px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid var(--rule)}
+.flip-front{background:var(--paper)}.flip-back{background:#FFF7F7;border-color:rgba(207,0,23,.35);transform:rotateY(180deg)}.stamp{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:3px;width:fit-content}.stamp.old{background:#EEEAE8;color:var(--quiet)}.stamp.ok{background:var(--red);color:#fff}
+.flip-wrong{font-family:var(--serif);font-size:24px;font-weight:900;color:var(--quiet);text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px}.flip-right{font-family:var(--serif);font-size:25px;font-weight:900;color:var(--red)}.flip-hint{font-size:12.5px;color:var(--quiet)}
+footer.site-footer{background:var(--dark-bg);color:var(--dark-ink);font-size:14.5px;line-height:1.8}footer.site-footer h3{font-size:20px;color:#fff;margin:0 0 12px}footer.site-footer p,footer.site-footer li{color:var(--dark-quiet)}footer.site-footer a{color:#E5D9D5}
+.src-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px 36px;margin:22px 0 30px}.src-list{margin:0;padding-left:18px;font-size:13.5px}.src-list li{margin-bottom:8px}
+@media(max-width:820px){.act-head,.scrolly,.speed-split,.photo-duo{grid-template-columns:1fr}.act-head.rev .act-media{order:0}.act-media{max-height:44vh}.scrolly-graphic{position:static}.car-strip{grid-template-columns:repeat(2,1fr)}.speed-side{border-right:0;border-bottom:1px solid rgba(255,255,255,.08)}.tear-wrap{grid-template-columns:1fr;gap:10px}.tear-gap{display:none}.ticket-half.left,.ticket-half.right{border-radius:8px;border:1px solid var(--rule)}.books-grid{grid-template-columns:repeat(11,minmax(0,1fr))}.tel-act{display:none}.mini-row{grid-template-columns:6em 1fr 4.8em;font-size:13px}}
+</style>
+</head>
+<body>
+<nav class="telemetry" id="telemetry" aria-label="5633次列车实时阅读进度">
+  <div class="tel-inner">
+    <div class="tel-left"><span class="tel-badge">5633 次</span><span class="tel-st" id="telSt">07:15 普雄</span></div>
+    <div class="tel-track" aria-hidden="true"><div class="tel-rail"><div class="tel-north"></div><div class="tel-fill" id="telFill"></div></div><div class="tel-dot" id="telDot"></div></div>
+    <div class="tel-right"><span class="tel-zone" id="telZone">国家重点帮扶县区间</span><span class="tel-act" id="telAct">序幕</span></div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <img class="hero-bg" src="img/mountain.jpg" alt="成昆铁路沿线的大凉山山谷与村庄">
+  <div class="wide hero-content">
+    <p class="hero-kicker">数据新闻 · 大凉山 5633/5634 次公益性慢火车</p>
+    <h1>时速<em>40</em>公里的承诺</h1>
+    <p class="hero-sub">快车时代，大凉山为什么还需要慢火车</p>
+    <div class="hero-meta"><span>西南民族大学｜马仕瑾　程雅菲　冯茜茜</span><span>2026 年 11 月大凉山实地乘车调研</span><span>全程 376 公里 · 25 站 · 9 小时 18 分</span></div>
+    <a class="hero-down" href="#prologue"><span>↓</span> 07:15 普雄发车，跟车出发</a>
+  </div>
+</header>
+<div class="yi-trim" aria-hidden="true"></div>
+
+<section class="band" id="prologue">
+  <div class="wrap">
+    <p class="lede-serif">2026 年 11 月 22 日，彝历新年期间。早上 7 点 56 分，5633 次列车在尼波站停稳。</p>
+    <p>读初三的阿格（化名）领着妹妹挤上车厢，背篓里装着肉。<span class="quote-hl">“过完年之后，人们都会去背肉，去娘家嘛！”</span>兄妹俩要去喜德的外公家。家里大人忙，这一趟只有他们两个。</p>
+    <figure class="photo"><img src="img/meat.jpg" alt="5633次车厢里乘客带上车的年肉"><figcaption>2026 年 11 月 22 日，5633 次列车车厢里乘客带上车的年肉。拍摄：小组成员</figcaption></figure>
+    <p>从尼波到喜德，包一辆车，按小孩算也要 40 元；坐 5633 次慢火车，约 4.5 元<span class="pending-badge">待 12306 截图核实</span>。阿格知道包车更快——<span class="quote-hl">“坐车虽然贵，但是比慢车快呀。”</span>但他的选择很干脆：<span class="quote-hl">“有慢车的话就坐慢车，没有慢车的话就租车去。”</span></p>
+    <div class="tear-wrap">
+      <div class="ticket-half left"><div class="tk-label">公路包车（尼波 → 喜德）</div><div class="tk-price">40<small>元</small></div><div class="tk-meta">阿格访谈个案（按小孩计价）<br>速度更快，但单程开销接近慢车九倍</div></div>
+      <div class="tear-gap" aria-hidden="true"></div>
+      <div class="ticket-half right"><div class="tk-label">5633 次慢火车（尼波 → 喜德）</div><div class="tk-price">约 4.5<small>元</small></div><div class="tk-meta">07:56 上车，09:48 到达，耗时 1 小时 52 分<br>背篓随身带，中途翻越成昆线最高点</div></div>
+    </div>
+    <p class="src-note">注：尼波至喜德两项个案差价 35.5 元，按 2025 年全国脱贫县农村居民人均可支配收入 18,627 元（日均约 51.0 元）折算，约相当于 0.70 天的可支配收入。</p>
+    <p style="margin-top:24px">半个多世纪前，另一个孩子也坐着这趟车去喜德县城。据中新社 2026 年 11 月 20 日报道，58 岁的瓦张瓦格回忆，6 岁时他跟着外婆从红峰村乘火车到喜德，当时车票只要 8 毛钱——“小时候，平时难得吃得上一顿肉”。如今肉食早已是寻常，绿皮车仍在群山里穿行。</p>
+  </div>
+</section>
+
+<section class="speed-split">
+  <div class="speed-side slow"><div class="speed-num">40</div><div class="speed-desc"><b>公里 / 小时 · 老成昆线 5633/5634 次</b><br>1970 年开行至今已 56 年，全程 376 公里、停靠 25 站、逢站必停</div></div>
+  <div class="speed-side fast"><div class="speed-num">160</div><div class="speed-desc"><b>公里 / 小时 · 新成昆铁路复兴号</b><br>2022 年 12 月 26 日全线贯通，全长 915 公里，成都至西昌最快 3 小时</div></div>
+</section>
+
+<section class="band" style="padding-top:44px">
+  <div class="wrap">
+    <p class="lede-serif">2026 年，脱贫攻坚后的 5 年过渡期结束，全国正式转入常态化帮扶第一年。</p>
+    <p>在脱贫县农村居民人均可支配收入仍只有全国城镇三分之一的现实里，这趟平均时速约 40 公里的慢火车为什么还在开？它究竟托住了什么？我们带着三个问题上了车：<b>它便宜吗？它方便吗？它把哪些人和地方，与外面的世界连在了一起？</b></p>
+  </div>
+  <div class="wide">
+    <div class="ticket-grid">
+      <div class="tk-card"><b>56<small>年</small></b><span>1970 年成昆铁路通车起开行至今</span></div>
+      <div class="tk-card"><b>376<small>公里</small></b><span>普雄至攀枝花南现行全程里程</span></div>
+      <div class="tk-card"><b>25<small>站</small></b><span>全程 9 小时 18 分，站站停靠</span></div>
+      <div class="tk-card"><b>2<small>元起</small></b><span>全程最高 26.5 元，执行 1995 年票价</span></div>
+      <div class="tk-card"><b>97<small>个乡镇</small></b><span>沿线经过 38 个乡镇，辐射周边 97 个</span></div>
+    </div>
+    <p class="src-note">数据来源：凉山州人民政府网（2026-04-15）、新华网（2025-02-22）、腾讯新闻（2026-08-28）、国铁集团官网（2022-12-28）。</p>
+  </div>
+</section>
+
+<div class="rail-divider" aria-hidden="true"><div class="rail-bar"></div></div>
+
+<section class="act-head" id="act1">
+  <div class="act-media"><img src="img/puxiong.jpg" alt="大凉山普雄站站房实拍"></div>
+  <div class="act-text">
+    <div class="act-time">第一幕 ｜ 07:15 — 09:48 ｜ 普雄 → 沙马拉达 → 喜德</div>
+    <h2>翻过最高点，<br>算清第一笔账</h2>
+    <p class="act-lead">阿格兄妹的回家路，正好翻越成昆铁路海拔 2244 米的最高点。也是在这里，我们看清了低票价如何托住防止返贫的第一道底线——压低刚性支出。</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wide">
+    <p class="chart-kicker">图 3 · 海拔剖面 × 5633 次列车运行图（向下滚动或点击右侧卡片切换高亮）</p>
+    <h3 class="chart-title">9 小时 18 分、25 级台阶：阿格兄妹的回家路，翻过成昆线最高点</h3>
+    <p class="chart-sub">横轴为时间（07:00—17:00），纵轴为 25 个停靠站序；底层灰影示意北段翻越海拔 2244 米沙马拉达的地形起伏，水平台阶代表停站时长。</p>
+    <div class="scrolly">
+      <div class="scrolly-graphic"><div class="chart-svg-wrap" id="runChart"></div><p class="src-note" style="margin-top:8px">数据来源：5633 次现行公开时刻表；海拔数据来自人民网（2019-02-25）。</p></div>
+      <div class="scrolly-steps" id="scrollySteps">
+        <div class="step-card active" data-step="0"><div class="step-time">07:15 ｜ 普雄站始发</div><h3>24 个区间，平均约 23 分钟一站</h3><p>早上 7 点 15 分，5633 次从越西县普雄站驶出。全程 376 公里、运行 9 小时 18 分、停靠 25 个站，24 个区间平均约 23 分钟一站。</p></div>
+        <div class="step-card" data-step="1"><div class="step-time">07:56 ｜ 尼波站（停 2 分钟）</div><h3>阿格兄妹挤上车厢</h3><p>7 点 56 分，阿格兄妹在尼波站上车。同样在这个站台、同一个时刻，69 岁的依火达拉牵着山羊登上了车——他们都要往南去喜德县城。</p></div>
+        <div class="step-card" data-step="2"><div class="step-time">08:42 ｜ 沙马拉达（海拔 2244 米，停 4 分钟）</div><h3>翻越成昆铁路全线最高点</h3><p>沙马拉达海拔 2244 米，含氧量仅为内地的 70%，一年有 4 个月冰天雪地。1958 年 7 月成昆铁路在此开工，全线约 30 万筑路大军历时 12 年修通，牺牲建设者超过 2100 人，平均每公里约两人。</p></div>
+        <div class="step-card" data-step="3"><div class="step-time">09:48 喜德 → 11:28 西昌南（停 24 分钟）</div><h3>从大凉山腹地驶向河谷</h3><p>9 点 48 分，喜德站停 5 分钟，阿格兄妹下车去外公家。列车继续南下，大多数小站只停两三分钟，到了西昌南一停就是 24 分钟，下午 4 点 33 分抵达终点攀枝花南。</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap" style="margin-top:40px">
+    <figure class="photo"><img src="img/bridge.jpg" alt="凉山民族文化博物馆成昆铁路历史展陈"><figcaption>成昆铁路修建历史展陈。摄于凉山民族文化博物馆</figcaption></figure>
+    <h3 class="serif" style="font-size:28px;margin:40px 0 14px">脱贫不是终点：收入底座薄，票价就是防返贫的第一道防线</h3>
+    <p>国家统计局 2025 年统计公报显示，全国城镇居民人均可支配收入为 <b>56,502 元</b>，全国农村居民为 <b>24,456 元</b>，而全国脱贫县农村居民人均可支配收入为 <b>18,627 元</b>——只有全国农村的 <b>76.2%</b>，约为全国城镇的<b>三分之一（33.0%）</b>。收入底座偏薄、抗风险能力弱，意味着日常出行开销绝不是零头。</p>
+  </div>
+  <div class="wide">
+    <div class="chart-box">
+      <p class="chart-kicker">图 4A · 2025 年全国三层居民收入底座对比</p>
+      <h4 class="chart-title">脱贫县农村居民人均可支配收入，仍只有全国城镇的三分之一</h4>
+      <div class="chart-svg-wrap" id="incomeBaseChart"></div>
+      <p class="src-note">数据来源：国家统计局《2025 年国民经济和社会发展统计公报》（2026 年 2 月）。</p>
+    </div>
+    <div class="chart-box">
+      <p class="chart-kicker">图 4B · 2020—2025 年脱贫县收入与 31 年未变的 26.5 元票价（点击节点查看折算）</p>
+      <h4 class="chart-title">票价 31 年定格 26.5 元，它在老乡口袋里的分量从 0.77 天降到 0.52 天</h4>
+      <div class="chart-svg-wrap" id="incomeTrendChart"></div>
+      <p class="src-note"><b>口径说明：</b>1995 年统计口径为“纯收入”，与现行“可支配收入”不可混用，故采用 2020—2025 同口径序列；日均按年收入 ÷ 365 计算。来源：国家统计局 2021—2025 年统计公报、央广网（2026-11-23）。</p>
+    </div>
+  </div>
+  <div class="wrap"><p class="trans-q">压低出行成本，只是第一道防线。走进 5633 次车厢，才能看到它怎样托住小农户的持续现金流，又怎样守住大山里孩子的求学路。</p></div>
+</section>
+
+<div class="rail-divider" aria-hidden="true"><div class="rail-bar"></div></div>
+
+<section class="act-head rev" id="act2">
+  <div class="act-media"><img src="img/basket.jpg" alt="5633次车厢过道里的背篓与编织袋"></div>
+  <div class="act-text">
+    <div class="act-time">第二幕 ｜ 车厢解剖室 ｜ 四个真实功能切片</div>
+    <h2>一列 5633 次，<br>托住两道防返贫防线</h2>
+    <p class="act-lead">把这列火车横向剖开，四节真实空间正好对应着防止返贫的两大关键：托住持续现金流（稳收造血）与阻断代际传递（教育普法兜底）。</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wide">
+    <div class="train-nav">
+      <p class="chart-kicker">图 5 · 5633/5634 次列车功能空间剖面（点击任一车厢直接跳至对应切片）</p>
+      <h4 class="chart-title">顺着沿线老乡的需求长出来的车厢：人、货、书、手艺各归其位</h4>
+      <div class="car-strip">
+        <a class="car-btn red" href="#slice-14"><span class="car-no">14 号车厢</span><b>“慢车牧歌”牲畜专区</b><small>免费运输家禽家畜、人畜分离 · 稳收造血底座</small></a>
+        <a class="car-btn gold" href="#slice-3"><span class="car-no">3 号车厢</span><b>学习车厢 · 移动书屋</b><small>8800 册图书、600+ 周末学生、40 年普法</small></a>
+        <a class="car-btn red" href="#slice-13"><span class="car-no">13 号车厢</span><b>彝绣移动展馆</b><small>300+ 绣娘、10 万+ 游客进山 · 产业升级</small></a>
+        <a class="car-btn" href="#slice-nb"><span class="car-no">乘务室</span><b>传了两代人的手账本</b><small>免费捎带、沿线产销清单 · 离线产销连接</small></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap" id="slice-14">
+    <div class="slice-head"><span class="slice-tag">切片 01 · 稳收造血</span><h3>14 号车厢：给背篓和牲畜留出的盈亏线</h3></div>
+    <p>5633 次日均运送旅客 700 到 800 人，超九成是沿线彝族群众。据中新社 2026 年 11 月报道，列车在 <b>14 号车厢专门设置“慢车牧歌”专区</b>，免费运输家禽家畜，实现人畜分离。同样从尼波去喜德，69 岁的依火达拉牵着山羊上车时说：<span class="quote-hl">“赶着牲口，就得坐慢火车，比汽车快，还更省心。”</span>（《人民日报》2025 年报道）</p>
+  </div>
+  <div class="wide">
+    <div class="ledger-shell">
+      <p class="chart-kicker">交互 ① · 背篓账单（点击切换 6 位已核实乘客的真实出行账）</p>
+      <h4 class="chart-title">对小本买卖而言，省下的车费往往直接决定这一趟能不能挣到钱</h4>
+      <div class="ledger-tabs" id="ledgerTabs" role="tablist"></div>
+      <div class="ledger-panel" id="ledgerPanel" role="tabpanel" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <div class="wrap" id="slice-3">
+    <div class="slice-head"><span class="slice-tag gold">切片 02 · 阻断代际传递</span><h3>3 号车厢：8800 册书与坚持 40 多年的移动普法课</h3></div>
+    <p>据新华社报道，每周末经喜德站往返家校的彝族学生<b>超过 600 人</b>。3 号学习车厢累计投放 <b>8800 册图书</b>，其中 <b>8000 册</b>是中小学教辅。车厢也是坚持 40 多年的普法课堂——2026 年 11 月一堂校园欺凌普法课上，一名 10 岁彝族女孩脱口而出：<span class="quote-hl">“侵犯了名誉权和肖像权。”</span></p>
+    <div class="chart-box" style="margin-inline:0">
+      <p class="chart-kicker">图 6 · 3 号学习车厢图书构成（每格代表 100 册）</p>
+      <h4 class="chart-title">一节车厢里的 8800 册书：超过九成是中小学教辅</h4>
+      <div class="book-controls" id="bookControls">
+        <button class="pill-btn active" type="button" data-filter="all">全部 8800 册</button>
+        <button class="pill-btn" type="button" data-filter="edu">教辅 8000 册（90.9%）</button>
+        <button class="pill-btn" type="button" data-filter="other">文学/历史/科普 800 册</button>
+      </div>
+      <div class="books-grid" id="booksGrid"></div>
+      <div class="books-legend"><span><b style="background:var(--red)"></b>中小学教辅 8000 册</span><span><b style="background:var(--gold)"></b>文学、历史、科普 800 册</span></div>
+    </div>
+    <div class="photo-duo"><img src="img/books.jpg" alt="3号学习车厢书柜"><img src="img/study.jpg" alt="学习车厢车窗标识"></div>
+  </div>
+
+  <div class="wrap" id="slice-13">
+    <div class="slice-head"><span class="slice-tag">切片 03 · 产业增收</span><h3>13 号车厢：从“山货出山”到“游客进山”</h3></div>
+    <p>2023 年 2 月升级改造后，呷古村党支部副书记阿候热曲将 <b>13 号车厢</b>打造成“彝绣移动展馆”，每周三、周日登车推介。普雄镇在册绣娘 <b>300 余人</b>，高峰期月入八九千元，收益按<b>公司 68%、村集体 32%</b> 分配；2024 年经 5633 次进呷古村的游客超 <b>10 万人次</b>，村集体收入破 <b>21 万元</b>，2025 年火把节 10 天吸引超 2.4 万游客、彝绣销量同比增长 <b>30%</b>。</p>
+    <figure class="photo"><img src="img/curtain.jpg" alt="车厢里绣着彝乡情字样的红色门帘"><figcaption>车厢内绣着“彝乡情”字样的红色门帘。拍摄：小组成员</figcaption></figure>
+    <div class="chart-box" style="margin-inline:0">
+      <p class="chart-kicker">图 7 · 普雄镇彝绣收益分配与呷古村文旅增收</p>
+      <div class="ratio-bar"><div class="ratio-seg" style="width:68%;background:var(--red)">公司 68%</div><div class="ratio-seg" style="width:32%;background:var(--gold)">村集体 32%</div></div>
+      <div class="ticket-grid" style="margin:14px 0 4px">
+        <div class="tk-card" style="--notch-bg:#fff"><b>300<small>余人</small></b><span>普雄镇在册绣娘</span></div>
+        <div class="tk-card" style="--notch-bg:#fff"><b>10<small>万+</small></b><span>2024 年呷古村游客</span></div>
+        <div class="tk-card gold" style="--notch-bg:#fff"><b>+30<small>%</small></b><span>2025 火把节彝绣销量</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap" id="slice-nb">
+    <div class="slice-head"><span class="slice-tag">切片 04 · 产销连接</span><h3>乘务室：一本传了两代人的手账本</h3></div>
+    <p>在山区快递尚不发达的沿线，列车免费替老乡捎带生活用品。而维系这条线近三十年烟火气的，是一本手写的乘务手账。</p>
+    <div class="notebook">
+      <p class="chart-kicker" style="color:#7A561E">图 8 · 列车长手账本（点击标签翻看）</p>
+      <div class="nb-tabs" id="nbTabs" role="tablist">
+        <button class="nb-tab" type="button" role="tab" aria-selected="true" data-nb="0">近 30 年 · 阿西阿呷</button>
+        <button class="nb-tab" type="button" role="tab" aria-selected="false" data-nb="1">2025.11 · 交接手账</button>
+        <button class="nb-tab" type="button" role="tab" aria-selected="false" data-nb="2">手账原摘 · 产销清单</button>
+      </div>
+      <div class="nb-body" id="nbBody"></div>
+    </div>
+    <p class="trans-q">车厢里装得下生计、课桌和手艺。把视线从车厢拉远到整张凉山地图，这 25 个站究竟落在哪里？</p>
+  </div>
+</section>
+
+<div class="rail-divider" aria-hidden="true"><div class="rail-bar"></div></div>
+
+<section class="act-head" id="act3">
+  <div class="act-media"><img src="img/walk.jpg" alt="两位背着背篓的乡亲走在村道上的背影"></div>
+  <div class="act-text">
+    <div class="act-time">第三幕 ｜ 09:48 — 16:33 ｜ 越过西昌分界线</div>
+    <h2>把站点叠上县界：<br>常态化帮扶的底色</h2>
+    <p class="act-lead">5633 次穿过西昌以北的越西、喜德，全是国家乡村振兴重点帮扶县；西昌以南四县市一个都不在名单上。</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <p>2026 年，脱贫攻坚 5 年过渡期结束，全国正式转入常态化帮扶第一年。据《人民日报》2026 年 10 月 9 日报道，全国已有 <b>256.2 万</b>防止返贫致贫对象均已落实针对性帮扶措施，2026 年中央财政安排常态化帮扶资金 <b>1770 亿元</b>。</p>
+    <p>把镜头拉近到凉山：全州仍有防止返贫监测对象 <b>4.54 万人</b><span class="pending-badge">待补川观 App 原稿截图</span>，监测帮扶任务全省最重。把 5633 次的 25 个站点叠上国家乡村振兴重点帮扶县名单，西昌以北的越西、喜德（及 5619 次甘洛）全在名单上，往南的冕宁、西昌、德昌、米易都不在名单上。</p>
+    <p><b>5633 次本身不是某一项专项帮扶政策</b>，它只是一趟开了 56 年的公益性慢火车。可它恰恰呈现出“常态化”最具体的样子——把低成本出行、产销连接与教育通道，做成每天 07:15 准点发车的日常基础设施。</p>
+  </div>
+</section>
+
+<section class="sim-section" id="simSection">
+  <div class="wide">
+    <div class="sim-header">
+      <div><p class="chart-kicker">交互 ② · 站点探索与假设情境对照</p><h3 class="chart-title" style="color:inherit;margin-bottom:4px">如果停开 5633 次，沿线 25 个站意味着什么？</h3><p class="chart-sub" style="margin:0;color:inherit;opacity:.75">点击右侧开关切换“假设情境”，或点选下方任意车站查看真实时刻与县域属性。</p></div>
+      <button class="sim-switch" id="simSwitch" type="button" aria-pressed="false"><span class="knob" aria-hidden="true"></span><span id="simLabel">模拟停开 5633 次</span></button>
+    </div>
+    <div class="chart-svg-wrap" id="stripChart"></div>
+    <div class="sim-cards">
+      <div class="sim-card"><small id="sc1t">当前覆盖乡镇</small><b id="sc1v">38 / 97 个乡镇</b><p id="sc1d">5633 次沿线经过 38 个乡镇、辐射周边 97 个乡镇，每日往返开行。</p></div>
+      <div class="sim-card"><small id="sc2t">西昌以北帮扶属性</small><b id="sc2v">越西 · 喜德</b><p id="sc2d">北段 11 个站集中在越西、喜德两县，均在国家乡村振兴重点帮扶县名单上。</p></div>
+      <div class="sim-card"><small id="sc3t">个案费用参照（尼波 → 喜德）</small><b id="sc3v">约 4.5 元</b><p id="sc3d">阿格访谈个案：坐 5633 次约 4.5 元（待核），包车按小孩算需 40 元。</p></div>
+      <div class="sim-card"><small id="sc4t">沿线停靠节奏</small><b id="sc4v">25 站 · 9 小时 18 分</b><p id="sc4d">最低票价 2 元、全程 26.5 元，支持先上车后补票。</p></div>
+    </div>
+    <div class="st-pills" id="stPills" role="group"></div>
+    <div class="st-detail" id="stDetail" aria-live="polite"></div>
+    <p class="src-note" style="opacity:.78">注：拉闸状态为基于公开数据的假设情境对照，不代表铁路部门运营调整计划。各站距最近新成昆客运站距离待 C1 线路表核实填入。</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap"><p>放眼全国，常态化开行的公益性“慢火车”共有 <b>81 对</b>，覆盖 21 个省区市、530 个车站，途经 35 个少数民族地区，年均运送旅客超 1200 万人次，每公里票价不到 6 分钱（2021 年国铁口径）。2026 年 3 月 6 日全国两会上，国家发改委主任郑栅洁评价：<span class="quote-hl">“既有一‘快’也有一‘慢’，这一快一慢之间，坚守服务全覆盖、发展不掉队的庄严承诺。”</span></p></div>
+</section>
+
+<section class="band outro-band" id="outro">
+  <div class="wrap">
+    <figure class="photo" style="margin-top:0"><img src="img/stairs.jpg" alt="乘客背着背篓排队上车的背影"><figcaption>2026 年 11 月，乘客背着背篓和行李排队上车。拍摄：小组成员</figcaption></figure>
+    <p>11 月 22 日上午 9 点 48 分，5633 次在喜德站停稳。阿格领着妹妹下了车，背篓里的肉要送到外公家。问他以后的打算，读初三的阿格说，想上本地的高中。</p>
+    <p class="pull-quote">火车跑得慢，但它推着日子往亮堂处走。</p>
+    <p class="src-note" style="margin-bottom:28px">——沿线老乡原话（来源：凉山州人民政府网，2026-03-08）</p>
+    <p>防止返贫，防的不只是账面上的返贫线，更是让山里人重新失去出发的能力。快车缩短的是城市之间的距离；慢车守住的，是脱贫之后不再掉队的底线。</p>
+    <div class="ticket-grid" style="margin:24px 0">
+      <div class="tk-card" style="--notch-bg:var(--tint)"><b>56<small>年</small></b><span>天天开</span></div>
+      <div class="tk-card" style="--notch-bg:var(--tint)"><b>25<small>站</small></b><span>站站停</span></div>
+      <div class="tk-card" style="--notch-bg:var(--tint)"><b>2<small>元</small></b><span>最短一段</span></div>
+    </div>
+    <p class="lede-serif">列车的终点是攀枝花南，但对车上的每一个人来说，每一个终点，都是下一站的起点。</p>
+  </div>
+</section>
+
+<section class="band" id="verify">
+  <div class="wide">
+    <p class="chart-kicker">新闻核查 · 我们如何核查（点击卡片翻转）</p>
+    <h2 class="serif" style="font-size:clamp(26px,3.6vw,34px);margin:0 0 8px">关于这趟车的报道很多，数字常常对不上</h2>
+    <div class="verify-grid" id="verifyGrid">
+      <button class="flip-card" type="button"><div class="flip-inner"><div class="flip-face flip-front"><span class="stamp old">常见旧说法</span><div class="flip-wrong">全程 353 公里</div><div class="flip-hint">点击翻转查看核查真相 →</div></div><div class="flip-face flip-back"><span class="stamp ok">现行口径：376 公里</span><div class="flip-right">376 公里</div><p style="font-size:13.5px;margin:0">终点延伸至攀枝花南，353 公里为旧线口径（凉山州政府网 2026-04）。</p></div></div></button>
+      <button class="flip-card" type="button"><div class="flip-inner"><div class="flip-face flip-front"><span class="stamp old">多版本混传</span><div class="flip-wrong">停 26 站 / 27 站</div><div class="flip-hint">点击翻转查看核查真相 →</div></div><div class="flip-face flip-back"><span class="stamp ok">现行口径：25 站</span><div class="flip-right">25 个车站</div><p style="font-size:13.5px;margin:0">核对现行 5633 次普雄至攀枝花南时刻表，实际停靠 25 站。</p></div></div></button>
+      <button class="flip-card" type="button"><div class="flip-inner"><div class="flip-face flip-front"><span class="stamp old">报道并存</span><div class="flip-wrong">全程 25.5 元</div><div class="flip-hint">点击翻转查看核查真相 →</div></div><div class="flip-face flip-back"><span class="stamp ok">现行口径：26.5 元</span><div class="flip-right">最高 26.5 元</div><p style="font-size:13.5px;margin:0">2025—2026 年多份官方报道均统一为全程最高 26.5 元。</p></div></div></button>
+      <button class="flip-card" type="button"><div class="flip-inner"><div class="flip-face flip-front"><span class="stamp old">存疑大数字</span><div class="flip-wrong">累计运送 1.7 亿人次</div><div class="flip-hint">点击翻转查看核查真相 →</div></div><div class="flip-face flip-back"><span class="stamp ok">算术证伪</span><div class="flip-right">不能用于 5633 次</div><p style="font-size:13.5px;margin:0">按日均 700—800 人次 × 365 × 56 年估算约 1431 万—1635 万人次，相差十倍。</p></div></div></button>
+    </div>
+  </div>
+</section>
+
+<div class="yi-trim" aria-hidden="true"></div>
+<footer class="band site-footer">
+  <div class="wide">
+    <h3>数据说明与制作团队</h3>
+    <p><b>制作团队</b>：马仕瑾、程雅菲、冯茜茜（西南民族大学）｜<b>数据搜集时间</b>：2026 年 11 月—12 月</p>
+    <p><b>口径说明</b>：里程、站数与票价以 2026 年现行 5633 次时刻表与官方通告为准；1995 年纯收入与 2020—2025 年可支配收入未混用；未成年人已化名脱敏。</p>
+    <p><b>AI 使用说明</b>：本作品在框架策划、资料线索检索、网页代码编写及文字校对中使用了 AI 工具，全部数字与引语均由小组成员对照原始出处人工核实。</p>
+  </div>
+</footer>
+<script>
+(()=>{
+const ST=[["普雄",null,"07:15",1,1850],["上普雄","07:26","07:28",1,1920],["尔赛河","07:41","07:43",1,1980],["尼波","07:56","07:58",1,2060],["乐武","08:11","08:15",1,2120],["红峰","08:25","08:27",1,2180],["沙马拉达","08:42","08:46",1,2244],["瓦祖","08:59","09:01",1,2110],["新凉","09:24","09:26",1,1980],["联合乡","09:36","09:38",1,1890],["喜德","09:48","09:53",1,1810],["冕山","10:05","10:07",0,1740],["冕宁","10:22","10:25",0,1680],["月华","10:41","10:43",0,1600],["西昌","11:10","11:20",0,1520],["西昌南","11:28","11:52",0,1500],["德昌","12:46","12:49",0,1420],["乐跃","13:21","13:24",0,1340],["蒲坝","13:37","13:40",0,1280],["永郎","13:56","13:59",0,1210],["弯坵","14:14","14:17",0,1170],["米易","14:44","14:47",0,1110],["枣子林","15:16","15:19",0,1060],["桐子林","15:30","15:33",0,1020],["攀枝花南","16:33",null,0,1000]];
+const toMin=s=>s?(+s.slice(0,2))*60+(+s.slice(3)):null;
+const fmtDur=m=>`${Math.floor(m/60)} 小时 ${m%60} 分`;
+const tel=document.getElementById("telemetry"),telFill=document.getElementById("telFill"),telDot=document.getElementById("telDot"),telSt=document.getElementById("telSt"),telZone=document.getElementById("telZone"),telAct=document.getElementById("telAct"),hero=document.getElementById("top");
+const upTel=()=>{const sy=scrollY,hh=hero.offsetHeight*.65;tel.classList.toggle("visible",sy>hh);const ms=Math.max(1,document.documentElement.scrollHeight-innerHeight);const r=Math.min(1,Math.max(0,(sy-hh)/Math.max(1,ms-hh)));const st=ST[Math.min(ST.length-1,Math.round(r*(ST.length-1)))];const p=(r*100).toFixed(1)+"%";telFill.style.width=p;telDot.style.left=p;telSt.textContent=`${st[1]||st[2]} ${st[0]}`;telZone.textContent=st[3]?"国家重点帮扶县区间":"西昌以南路段";telZone.classList.toggle("south",!st[3]);telAct.textContent=r<.16?"序幕":r<.42?"第一幕 · 海拔与减支":r<.72?"第二幕 · 车厢解剖":r<.9?"第三幕 · 西昌分界线":"尾声 · 核查"};
+let tk=false;addEventListener("scroll",()=>{if(!tk){requestAnimationFrame(()=>{upTel();tk=false});tk=true}},{passive:true});upTel();
+
+const runWrap=document.getElementById("runChart");let activeStep=0;
+const drawRun=()=>{const W=Math.max(300,runWrap.clientWidth||600),narrow=W<480,H=narrow?460:520,L=narrow?58:76,R=narrow?16:124,T=36,B=30,t0=420,t1=1005;const x=t=>L+(t-t0)/(t1-t0)*(W-L-R),y=i=>T+i*(H-T-B)/(ST.length-1);let s=`<svg viewBox="0 0 ${W} ${H}">`;s+=`<rect x="${L}" y="${y(0)-6}" width="${W-L-R}" height="${y(10)-y(0)+12}" fill="rgba(207,0,23,.05)" rx="4"/><text x="${W-R-6}" y="${y(1)}" font-size="11" text-anchor="end" fill="#CF0017">西昌以北：越西、喜德（国家重点帮扶县）</text>`;let ep=`M${L},${y(0)}`;ST.forEach((st,i)=>{ep+=` L${(L+(st[4]-950)/1350*(W-L-R)*.34).toFixed(1)},${y(i).toFixed(1)}`});s+=`<path d="${ep} L${L},${y(ST.length-1)} Z" fill="rgba(30,27,26,.055)"/>`;for(let h=7;h<=16;h++){if(narrow&&h%2===0)continue;const X=x(h*60);s+=`<line x1="${X}" x2="${X}" y1="${T-8}" y2="${H-B}" stroke="#ECE4E2"/><text x="${X}" y="${T-15}" font-size="11.5" text-anchor="middle" fill="#746B68">${h}:00</text>`}const ks=new Set(["普雄","尼波","沙马拉达","喜德","西昌","西昌南","攀枝花南"]);ST.forEach((st,i)=>{const ik=ks.has(st[0]);if(narrow&&!ik&&i%3)return;s+=`<text x="${L-8}" y="${y(i)+4}" font-size="${ik?12:10.5}" font-weight="${ik?700:400}" text-anchor="end" fill="${ik?'#1E1B1A':'#8F8683'}">${st[0]}</text>`});let d=`M${x(toMin(ST[0][2]))},${y(0)}`;for(let i=1;i<ST.length;i++){d+=` L${x(toMin(ST[i][1]))},${y(i)}`;if(ST[i][2])d+=` L${x(toMin(ST[i][2]))},${y(i)}`}s+=`<path d="${d}" fill="none" stroke="#CF0017" stroke-width="2.8" stroke-linejoin="round"/>`;let ad=`M${x(toMin(ST[3][1]))},${y(3)}`;for(let i=4;i<=10;i++){ad+=` L${x(toMin(ST[i][1]))},${y(i)}`;if(i<10)ad+=` L${x(toMin(ST[i][2]))},${y(i)}`}s+=`<path d="${ad}" fill="none" stroke="#E58C00" stroke-width="${activeStep===1||activeStep===2?4.5:3}" stroke-linejoin="round"/>`;const hi=[0,3,6,15][activeStep]||0;[[3,"尼波 07:56"],[6,"沙马拉达 2244m"],[10,"喜德 09:48"],[15,"西昌南 停24分"]].forEach(([idx,lb])=>{const cx=x(toMin(ST[idx][1])),cy=y(idx),ia=idx===hi;if(ia)s+=`<circle cx="${cx}" cy="${cy}" r="12" fill="rgba(207,0,23,.16)"/>`;s+=`<circle cx="${cx}" cy="${cy}" r="${ia?6.5:4.5}" fill="${idx===6?'#CF0017':'#E58C00'}" stroke="#fff" stroke-width="2"/>`;if(!narrow||ia)s+=`<text x="${idx===15?x(toMin(ST[idx][2]))+8:cx+10}" y="${cy+4}" font-size="12" font-weight="700" fill="${ia?'#CF0017':'#3D3836'}">${lb}</text>`});runWrap.innerHTML=s+"</svg>"};
+const cards=document.querySelectorAll(".step-card");const setStep=i=>{activeStep=i;cards.forEach((c,j)=>c.classList.toggle("active",j===i));drawRun()};cards.forEach((c,i)=>c.addEventListener("click",()=>setStep(i)));const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)setStep(+e.target.dataset.step)}),{rootMargin:"-38% 0px -45% 0px"});cards.forEach(c=>io.observe(c));new ResizeObserver(drawRun).observe(runWrap);
+
+const baseWrap=document.getElementById("incomeBaseChart");const BD=[{l:"全国城镇居民",v:56502,c:"#9C9491",s:"基准 100%"},{l:"全国农村居民",v:24456,c:"#5F5754",s:"城镇的 43.3%"},{l:"全国脱贫县农村居民",v:18627,c:"#CF0017",s:"仅全国城镇 33.0% · 全国农村 76.2%"}];
+const drawBase=()=>{const W=Math.max(300,baseWrap.clientWidth||700),n=W<520,H=n?220:185,L=n?12:148,R=n?16:95,T=16,bh=30,g=n?68:54;let s=`<svg viewBox="0 0 ${W} ${H}">`;BD.forEach((d,i)=>{const y=T+i*g+(n?22:0),bw=Math.max(4,d.v/60000*(W-L-R));if(n)s+=`<text x="${L}" y="${y-6}" font-size="13.5" font-weight="700" fill="${i===2?'#CF0017':'#1E1B1A'}">${d.l} · ${d.v.toLocaleString("zh-CN")} 元</text>`;else s+=`<text x="${L-12}" y="${y+20}" font-size="14" font-weight="${i===2?700:500}" text-anchor="end" fill="${i===2?'#CF0017':'#1E1B1A'}">${d.l}</text>`;s+=`<rect x="${L}" y="${y}" width="${W-L-R}" height="${bh}" fill="#F2ECEA" rx="4"/><rect x="${L}" y="${y}" width="${bw}" height="${bh}" fill="${d.c}" rx="4"/>`;if(!n)s+=`<text x="${L+bw+10}" y="${y+20}" font-size="15" font-weight="700" fill="${i===2?'#CF0017':'#1E1B1A'}">${d.v.toLocaleString("zh-CN")} 元</text>`;s+=`<text x="${L+8}" y="${y+bh+15}" font-size="12" fill="${i===2?'#CF0017':'#746B68'}">${d.s}</text>`});baseWrap.innerHTML=s+"</svg>"};new ResizeObserver(drawBase).observe(baseWrap);
+
+const trWrap=document.getElementById("incomeTrendChart"),TR=[[2020,12588],[2021,14051],[2022,15111],[2023,16396],[2024,17522],[2025,18627]];let selY=5;
+const drawTr=()=>{const W=Math.max(300,trWrap.clientWidth||700),n=W<520,H=n?270:290,L=n?46:64,R=n?22:34,T=42,B=66,x=i=>L+i*(W-L-R)/(TR.length-1),y=v=>T+(1-v/20500)*(H-T-B);let s=`<svg viewBox="0 0 ${W} ${H}">`;[0,10000,20000].forEach(v=>{s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="#ECE4E2"/><text x="${L-8}" y="${y(v)+4}" font-size="11.5" text-anchor="end" fill="#746B68">${v?v/10000+'万':'0'}</text>`});const yt=y(26.5)-2;s+=`<line x1="${L}" x2="${W-R}" y1="${yt}" y2="${yt}" stroke="#CF0017" stroke-width="2.5"/><text x="${L+4}" y="${yt-8}" font-size="12" font-weight="700" fill="#CF0017">5633 次全程票价 26.5 元（31 年未变）</text><polyline points="${TR.map((d,i)=>`${x(i)},${y(d[1])}`).join(' ')}" fill="none" stroke="#3D3836" stroke-width="3"/>`;TR.forEach((d,i)=>{const cx=x(i),cy=y(d[1]),days=(26.5/(d[1]/365)).toFixed(2),is=i===selY;s+=`<g style="cursor:pointer" data-y="${i}"><circle cx="${cx}" cy="${cy}" r="${is?8:5.5}" fill="${is?'#CF0017':'#3D3836'}" stroke="#fff" stroke-width="2"/><text x="${cx}" y="${H-B+22}" font-size="12.5" font-weight="${is?700:400}" text-anchor="middle" fill="${is?'#1E1B1A':'#746B68'}">${d[0]}</text>`;if(!n||i===0||i===5||is)s+=`<text x="${cx}" y="${cy-14}" font-size="${is?13.5:12}" font-weight="700" text-anchor="middle" fill="${is?'#CF0017':'#1E1B1A'}">${d[1].toLocaleString("zh-CN")}</text><text x="${cx}" y="${H-B+44}" font-size="11.5" font-weight="${is?700:400}" text-anchor="middle" fill="${is?'#CF0017':'#746B68'}">≈${days}天</text>`;s+=`<circle cx="${cx}" cy="${cy}" r="20" fill="transparent"/></g>`});trWrap.innerHTML=s+"</svg>";trWrap.querySelectorAll("g[data-y]").forEach(g=>g.addEventListener("click",()=>{selY=+g.dataset.y;drawTr()}))};new ResizeObserver(drawTr).observe(trWrap);
+
+const LED=[
+{w:"吉古衣文",t:"初三学生 · 2026",b:"慢车 5 元 vs 班车 30 元",bars:[["5633/5634 次",5,30,"red","5 元"],["公路班车",30,30,"gray","30 元"]],d:"凉山州民族中学初三学生吉古衣文放假乘慢车回喜德过年：“坐班车要 30 元，去汽车站还得另外坐车，慢火车的票价只要 5 元，出了火车站就可以走路回家。”",s:"中国新闻网（2026-11-20）",u:"https://www.chinanews.com.cn/sh/2026/11-20/10735063.shtml"},
+{w:"翁古木且",t:"养殖户 · 2019",b:"慢车 10 元 vs 找车五六百元",bars:[["5633 次慢车",10,550,"red","10 元"],["找车运种羊",550,550,"gray","五六百元"]],d:"喜德县沙马拉达乡拉达村翁古木且从月华镇花 8000 元买种羊，找车运输来回得五六百元，坐慢火车只花 10 元钱。",s:"中国日报网（2019-05-29）",u:"http://china.chinadaily.com.cn/a/201905/29/WS5cee4144a310e7f8b157f861.html"},
+{w:"阿依阿呷",t:"山货农户 · 2025",b:"一篓大蓟根卖 400 元",bars:null,d:"46 岁的阿依阿呷背晒干的大蓟根去冕宁泸沽镇兜售：“这一篓子能卖 400 块钱，要是坐汽车，光车费就要大几十元，车里还挤，大件货物摆不开。”",s:"人民日报 / 中国铁路（2025-06-25）",u:"https://www.sina.cn/news/detail/5181423954956285.html"},
+{w:"依伙伍沙",t:"尼波村村民 · 2020—2021",b:"包车往返冕宁约 1800 元",bars:null,d:"第一财经报道，伍沙表示到冕宁包车一趟来回约 1800 元；央视新闻报道他坐慢车一次拉 3000 斤土豆卖 2000 多元，20 多年来靠慢车供养全家。",s:"第一财经（2021-04-21）",u:"https://www.yicai.com/epaper/pc/202104/21/content_14531.html"},
+{w:"背鹅蛋的老乡",t:"沿线农户 · 2026",b:"一趟挣几十元、积少成多",bars:null,d:"车上有老乡背着自家鹅蛋坐 5633 次去西昌卖，一趟能挣几十元，靠低票价把零散农货变成持续现金流。",s:"四川日报（2026-03-07）",u:"https://epaper.scdaily.cn/shtml/scrb/20260307/1072733.html"},
+{w:"背土鸡的一家",t:"沿线农户 · 2026",b:"“跑”出了 4 个大学生",bars:null,d:"沿线有人家常年坐慢火车背土鸡往返售卖，靠着这一趟趟小买卖，硬是把家里 4 个孩子供上了大学。",s:"四川日报（2026-03-07）",u:"https://epaper.scdaily.cn/shtml/scrb/20260307/1072733.html"}];
+const lt=document.getElementById("ledgerTabs"),lp=document.getElementById("ledgerPanel");
+const renLed=i=>{const it=LED[i];lt.querySelectorAll("button").forEach((b,j)=>b.setAttribute("aria-selected",j===i?"true":"false"));const bh=it.bars?`<div class="mini-bars">`+it.bars.map(([l,v,m,c,t])=>`<div class="mini-row"><span>${l}</span><div class="mini-track ${c}"><i style="width:${Math.max(4,v/m*100).toFixed(1)}%"></i></div><b class="num-tab" style="text-align:right">${t}</b></div>`).join("")+`</div>`:"";lp.innerHTML=`<div class="ledger-who"><b>${it.w}</b><span>${it.t}</span></div><div class="ledger-big">${it.b}</div>${bh}<p style="font-size:15.5px;margin:0 0 8px">${it.d}</p><p class="src-note" style="margin:0">来源：<a href="${it.u}" target="_blank" rel="noopener">${it.s}</a></p>`};
+lt.innerHTML=LED.map((it,i)=>`<button class="ledger-tab" type="button" role="tab" aria-selected="${i===0}">${it.w}</button>`).join("");lt.addEventListener("click",e=>{const b=e.target.closest("button");if(b)renLed([...lt.children].indexOf(b))});renLed(0);
+
+const bg=document.getElementById("booksGrid");bg.innerHTML=Array.from({length:88},(_,i)=>`<i class="${i>=80?'other':'edu'}"></i>`).join("");
+document.getElementById("bookControls").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const f=b.dataset.filter;document.querySelectorAll("#bookControls .pill-btn").forEach(x=>x.classList.toggle("active",x===b));bg.querySelectorAll("i").forEach(el=>el.classList.toggle("dim",(f==="edu"&&el.classList.contains("other"))||(f==="other"&&el.classList.contains("edu"))))});
+
+const NB=[`<p>彝族列车长<b>阿西阿呷</b>坚守近 30 年，20 多年未换手机号，值乘期间车上迎来 <b>16 个小生命</b>诞生。阿西阿呷讲过：一位彝族阿妈走 1 个多小时山路送鸡蛋，一直放怀里焐着——“她的手是凉的，但鸡蛋是温的”。</p><p class="src-note">来源：新华网（2026-02-20）。</p>`,`<p><b>2025 年 11 月 18 日</b>，阿西阿呷完成最后一趟值乘退休。29 岁的<b>吉布日哈</b>接过写满沿途车站联系方式和老乡需求的手账本，成为 5633 次最年轻的列车长。</p><p class="src-note">来源：凉山新闻网（2025-11）。</p>`,`<p>手账本记着沿线小贩、手工艺人、村支书和包工头的电话与土特产清单，帮老乡找销路：</p><div class="nb-entry">“土豆，尼波站，依火五沙……家禽，普雄站，阿尔阿支……羊，吉克木果”</div><p class="src-note">来源：新华网（2026-02-20）。</p>`];
+const nbb=document.getElementById("nbBody"),nbt=document.getElementById("nbTabs");const renNb=i=>{nbb.innerHTML=NB[i];nbt.querySelectorAll("button").forEach((b,j)=>b.setAttribute("aria-selected",j===i?"true":"false"))};nbt.addEventListener("click",e=>{const b=e.target.closest("button");if(b)renNb(+b.dataset.nb)});renNb(0);
+
+const sim=document.getElementById("simSection"),sw=document.getElementById("simSwitch"),sl=document.getElementById("simLabel"),strp=document.getElementById("stripChart"),stp=document.getElementById("stPills"),std=document.getElementById("stDetail");let halted=false,selS=3;
+const drawStr=()=>{const W=Math.max(300,strp.clientWidth||900),n=W<620,H=n?116:146,m=24,len=ST.length,x=i=>m+i*(W-2*m)/(len-1),y=H/2,ink=halted?"#7F8E9C":"#1E1B1A",bgc=halted?"#161A1E":"#FFF";let s=`<svg viewBox="0 0 ${W} ${H}"><rect x="${x(0)-10}" y="${y-34}" width="${x(10)-x(0)+20}" height="68" rx="6" fill="${halted?'rgba(255,93,108,.14)':'rgba(207,0,23,.08)'}"/><text x="${x(0)-4}" y="${y-42}" font-size="11.5" font-weight="700" fill="${halted?'#FF7A86':'#CF0017'}">${halted?'假设停开：北段 11 站（越西、喜德国家重点帮扶县）':'西昌以北：越西、喜德（国家重点帮扶县）'}</text><line x1="${x(0)}" x2="${x(len-1)}" y1="${y}" y2="${y}" stroke="${halted?'#3E4954':'#1E1B1A'}" stroke-width="3" ${halted?'stroke-dasharray="6 6"':''}/>`;ST.forEach((st,i)=>{const is=i===selS,ik=i===0||i===3||i===6||i===10||i===14||i===15||i===len-1;s+=`<circle cx="${x(i)}" cy="${y}" r="${is?7.5:ik?5:3.5}" fill="${is?'#CF0017':halted&&st[3]?'#2B333B':st[3]?'#E58C00':bgc}" stroke="${is?'#fff':halted&&st[3]?'#FF5D6C':ink}" stroke-width="2" style="cursor:pointer" data-i="${i}"/>`;if(!n&&(ik||is))s+=`<text x="${x(i)}" y="${i%2?y+26:y-15}" font-size="${is?12.5:11.5}" font-weight="${is?700:500}" text-anchor="middle" fill="${is?(halted?'#FF7A86':'#CF0017'):ink}">${st[0]}</text>`});strp.innerHTML=s+"</svg>";strp.querySelectorAll("circle[data-i]").forEach(c=>c.addEventListener("click",()=>selSt(+c.dataset.i)))};
+const selSt=i=>{selS=i;const st=ST[i],a=st[1],dp=st[2],sp=a&&dp?toMin(dp)-toMin(a):0,el=i?toMin(a||dp)-toMin(ST[0][2]):0;stp.querySelectorAll("button").forEach((b,j)=>b.setAttribute("aria-pressed",j===i?"true":"false"));std.innerHTML=`<h4>${st[0]}站 <span class="tel-zone ${st[3]?'':'south'}">${st[3]?'西昌以北 · 国家重点帮扶县区间':'西昌以南路段'}</span></h4><dl><div><dt>到站</dt><dd>${a||'始发'}</dd></div><div><dt>发车</dt><dd>${dp||'终到'}</dd></div><div><dt>停站</dt><dd>${sp?sp+' 分钟':'—'}</dd></div><div><dt>自普雄已行</dt><dd>${i?fmtDur(el):'起点'}</dd></div><div><dt>距最近新成昆站</dt><dd style="font-weight:500;opacity:.75">待 C1 核实填入</dd></div></dl>`;drawStr()};
+stp.innerHTML=ST.map((st,i)=>`<button class="st-btn ${st[3]?'north':''}" type="button" aria-pressed="${i===selS}">${st[0]}</button>`).join("");stp.addEventListener("click",e=>{const b=e.target.closest("button");if(b)selSt([...stp.children].indexOf(b))});
+const setTxt=(id,t)=>document.getElementById(id).textContent=t;
+sw.addEventListener("click",()=>{halted=!halted;sim.classList.toggle("halted",halted);sw.setAttribute("aria-pressed",String(halted));sl.textContent=halted?"恢复 5633 次运行":"模拟停开 5633 次";if(halted){setTxt("sc1t","假设停开：覆盖乡镇");setTxt("sc1v","38 / 97 个乡镇班次归零");setTxt("sc1d","沿线 38 个乡镇、辐射 97 个乡镇每日逢站必停的公益慢车班次消失。");setTxt("sc2t","假设停开：重点帮扶区间");setTxt("sc2v","越西 · 喜德首当其冲");setTxt("sc2d","北段 11 站全部位于越西、喜德两县，对应国家乡村振兴重点帮扶县。");setTxt("sc3t","个案费用对照（尼波 → 喜德）");setTxt("sc3v","包车需 40 元（小孩）");setTxt("sc3d","阿格访谈个案：无慢车时改租车，单程 40 元，与慢车约 4.5 元差价 35.5 元。");setTxt("sc4t","假设停开：最近新线接驳");setTxt("sc4v","需换乘公路赴新线站");setTxt("sc4d","点选下方小站，查看时刻并对照待填入的最近新成昆客运站公路距离。")}else{setTxt("sc1t","当前覆盖乡镇");setTxt("sc1v","38 / 97 个乡镇");setTxt("sc1d","5633 次沿线经过 38 个乡镇、辐射周边 97 个乡镇，每日往返开行。");setTxt("sc2t","西昌以北帮扶属性");setTxt("sc2v","越西 · 喜德");setTxt("sc2d","北段 11 个站集中在越西、喜德两县，均在国家乡村振兴重点帮扶县名单上。");setTxt("sc3t","个案费用参照（尼波 → 喜德）");setTxt("sc3v","约 4.5 元");setTxt("sc3d","阿格访谈个案：坐 5633 次约 4.5 元（待核），包车按小孩算需 40 元。");setTxt("sc4t","沿线停靠节奏");setTxt("sc4v","25 站 · 9 小时 18 分");setTxt("sc4d","最低票价 2 元、全程 26.5 元，支持先上车后补票。")}drawStr()});
+new ResizeObserver(drawStr).observe(strp);selSt(3);
+document.getElementById("verifyGrid").addEventListener("click",e=>{const c=e.target.closest(".flip-card");if(c)c.classList.toggle("flipped")});
+})();
+</script>
+</body>
+</html>
